@@ -1,0 +1,4 @@
+crewai
+langchain-groq
+pandas
+python-dotenv
